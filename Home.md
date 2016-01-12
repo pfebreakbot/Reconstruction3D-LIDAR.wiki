@@ -44,7 +44,7 @@ Dimensions de l'axe: Ø8 x 20 mm
 Dimensions: 57 x 57 x 105 mm
 Poids: 1,25 kg
 
-### Concernant le servomoteur, nous en avons pris un qui tourne à 180 degrés :+1 : RB-Hit-87
+### Pour le servomoteur, il nous en fallait un qui tourne à 180 degrés : RB-Hit-87
 HS-485HB offre un couple optimal ainsi qu'une résolution et un centrage parfaits
 Vitesse (sec/60o) : 0,20 (4,8 V), 0,17 (6 V)
 Couple (kg-cm) : 5,2 (4,8 V), 6,4 (6 V)
