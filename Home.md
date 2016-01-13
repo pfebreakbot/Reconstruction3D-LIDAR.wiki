@@ -1,3 +1,5 @@
+
+***
 Welcome to the Cartography3D-LIDAR wiki!
 
 # Enoncé des problèmes que le projet adresse
@@ -64,3 +66,4 @@ Nous nous sommes mis d’accord sur 2° entre les captures. En effet, cela para�
 ## Impression 3D
 Les objets 3D peuvent être conçus par nombre de logiciels de modélisation à travers un long procédé. Ce processus de prototypage se trouve accéléré en se tournant vers le logiciel Blender. En effet, la modélisation de notre structure sera faite sous FreeCAD, mais pour vérifier que qu’elle correspond à ce que nous attendons, nous la vérifierons avec Blender.
 Pour répondre à la problématique de la dissipation thermique des composants, nous avons décidé de créer notre structure de façon alvéolaire, pour permettre à la chaleur de se dissiper.
+***
