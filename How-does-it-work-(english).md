@@ -57,7 +57,7 @@ When we use the engine with a PWM, we generate a spurious frequency. In addition
 
 ### LIDAR
 
-We agreed on between the 2 catches. Indeed, it seems to be a good ratio between the scanning time (216S to 120x360) and the gap between the points according to their LIDAR-object distance. If we can get a small gap we will, this would increase the accuracy of measurements, however, we must also respect the time constraints of up to 3 minutes for all the measures.
+We agreed on 2 degrees between two measurements. Indeed, it seems to be a good ratio between the scanning time (216S to 120x360) and the gap between the points according to their LIDAR-object distance. If we can get a small gap we will, this would increase the accuracy of measurements, however, we must also respect the time constraints of up to 3 minutes for all the measures.
 
 ### 3D printing
 
