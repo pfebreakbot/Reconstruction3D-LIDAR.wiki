@@ -42,7 +42,9 @@ Dimensions: 57 x 57 x 105 mm
 Poids: 1,25 kg
 
 ### Pour le servomoteur, il nous en fallait un qui tourne à 180 degrés : RB-Hit-87
+
 ![servo](https://cloud.githubusercontent.com/assets/16665001/12484928/d928f09a-c05c-11e5-92ed-02cd94b424ce.png)
+
 HS-485HB offre un couple optimal ainsi qu'une résolution et un centrage parfaits
 Vitesse (sec/60o) : 0,20 (4,8 V), 0,17 (6 V)
 Couple (kg-cm) : 5,2 (4,8 V), 6,4 (6 V)
