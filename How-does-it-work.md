@@ -22,6 +22,8 @@ Maximum consumption measured: 350 mA Weight: 45 g
 
 ## Hardware
 
+![image](https://cloud.githubusercontent.com/assets/16665001/12484826/56e8f9c2-c05c-11e5-8748-e391511032f1.GIF)
+
 Regarding the engine, we have set some constraints. The first was explained in the section on objectives. It concerns the pitch angle. Indeed, we want a satisfactory accuracy in our mapping, we must have a small angle measurement to stick to our goals. However, it is also necessary that these measurements are made in less than 3 minutes to not interfere with the user duration. The second constraint relates to the weight supported by the engine. The whole structure will rest on, so we choose the material according to its holding torque: it had to be high enough to support all the other components. We therefore chose an engine that meets these requirements: 
 Engine 23HS41-1804S
 
