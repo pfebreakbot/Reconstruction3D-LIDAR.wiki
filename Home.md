@@ -5,4 +5,4 @@ Our goal is to build a system to obtain a 3D mapping of an interior space. This 
 The idea is to determine the physical dimensions of a fixed space. The accuracy of our results depend on how many steps our system will take in this space. We will do more measurements, calculations will take more time. The number of measurement is limited by the pitch angle of our pole motor as well as that of our booster. We must therefore choose the hardware components that we will provide satisfactory precision compared to the space that we want to map.
 Our solution will form a fixed structure resembling a small turret capable of directing the laser in three dimensional space. It must be stable, to avoid disruptions caused by measures the movements of the motor. We will do it as small as possible so that it is easily implementable on another system.
 
-![image]([http://www.hostingpics.net/viewer.php?id=645928imagestructure.png][img]http://img11.hostingpics.net/pics/645928imagestructure.png)
+![image](http://www.hostingpics.net/viewer.php?id=645928imagestructure.png][img]http://img11.hostingpics.net/pics/645928imagestructure.png)
