@@ -28,3 +28,37 @@ Maximum consumption measured: 350 mA Weight: 45 g
 
 Regarding the engine, we have set some constraints. The first was explained in the section on objectives. It concerns the pitch angle. Indeed, we want a satisfactory accuracy in our mapping, we must have a small angle measurement to stick to our goals. However, it is also necessary that these measurements are made in less than 3 minutes to not interfere with the user duration. The second constraint relates to the weight supported by the engine. The whole structure will rest on, so we choose the material according to its holding torque: it had to be high enough to support all the other components. We therefore chose an engine that meets these requirements: 
 Engine 23HS41-1804S
+
+### Stepper motor-no bipolar Nema size 23,
+
+High precision, vibration and very low noise levels. 
+No angle: 1.8 ° 
+Power: 4.95 V Resistance / phase current 2.75 ohm / phase 
+Inductance 1.8 A / phase 
+Holding torque mH 17: 24 kg.cm connection: 4 
+Dimensions of son axis: Ø 8 x 20 mm Size: 57 x 57 x 105 mm 
+Weight: 1.25 kg
+
+### For the actuator, we needed one that rotates 180 degrees: RB-Hit-87
+
+HS-485HB offers optimum torque as well as a resolution and a perfect centering 
+Speed ​​(sec / 60o): 0.20 (4.8 V), 0.17 (6 V) 
+Torque (kg-cm): 5.2 (4.8 V), 6.4 (6 V) 
+Dimensions (mm): 39.9 x 19.8 x 37.9 
+Weight (g): 45
+
+### The step-down controller is necessary for 5V supply components.
+
+Its intensity must exceed the total need of the components. We have chosen a voltage regulator 
+Step-Down: D15V70F5S3 
+Input voltage between 4.5V and 24V
+Output voltages selectable 5V or 3.3V 7A 
+When we use the engine with a PWM, we generate a spurious frequency. In addition, the engine running itself generates noise. For these two reasons, it is often useful to add filter capacitors across the motor terminals.
+
+### LIDAR
+
+We agreed on between the 2 catches. Indeed, it seems to be a good ratio between the scanning time (216S to 120x360) and the gap between the points according to their LIDAR-object distance. If we can get a small gap we will, this would increase the accuracy of measurements, however, we must also respect the time constraints of up to 3 minutes for all the measures.
+
+### 3D printing
+
+3D objects may be designed by modeling software number through a long process. This prototyping process is accelerated by turning to Blender. Indeed, modeling our structure will be made on FreeCAD but to verify that it matches what we expect, we will check it with Blender. To address the problem of heat dissipation components, we decided to create our way of honeycomb structure to allow heat to dissipate.
