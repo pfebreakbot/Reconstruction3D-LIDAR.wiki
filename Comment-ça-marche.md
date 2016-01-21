@@ -1,7 +1,4 @@
 
-***
-Welcome to the Cartography3D-LIDAR wiki!
-
 # Enoncé des problèmes que le projet adresse
 En robotique, la détection de l’environnement physique 3D a été surtout traitée à l’aide de capteurs très perfectionnés tel que des télémètres lasers à balayage ou encore des caméras couplées à de l’infrarouge. Ces types de détection sont très chers pour les premiers et lourds en terme de traitement pour les seconds. Ils ne sont pas adaptables à tous les systèmes robotiques. En effet, le flux dense de données fourni par une caméra comporte des informations non nécessaires à la cartographie.
 Le résultat fourni sur l’environnement 3D est très précis, nous donnant de nombreux détails. Nous pensons que ces solutions nous donnent trop d’informations, et qu’elles ne pourront être traitées par des systèmes embarqués sur des robot qui ont une autre fonction que la cartographie. Par exemple, une plateforme roulante de surveillance intérieure pourrait fonctionner par cartographie 3D : cette solution permettrait d’avoir une vision globale de l’endroit à surveiller, sans avoir aucun angle mort.
