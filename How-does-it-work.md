@@ -39,6 +39,8 @@ Weight: 1.25 kg
 
 ### For the actuator, we needed one that rotates 180 degrees: RB-Hit-87
 
+![servo](https://cloud.githubusercontent.com/assets/16665001/12484928/d928f09a-c05c-11e5-92ed-02cd94b424ce.png)
+
 HS-485HB offers optimum torque as well as a resolution and a perfect centering 
 Speed ​​(sec / 60o): 0.20 (4.8 V), 0.17 (6 V) 
 Torque (kg-cm): 5.2 (4.8 V), 6.4 (6 V) 
