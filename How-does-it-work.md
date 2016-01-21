@@ -29,6 +29,9 @@ Engine 23HS41-1804S
 
 ### Stepper motor-no bipolar Nema size 23,
 
+![tourne](https://cloud.githubusercontent.com/assets/16665001/12484930/d947fb2a-c05c-11e5-9846-8edcfac89a85.png)
+![Moteur](https://cloud.githubusercontent.com/assets/16665001/12484929/d947d848-c05c-11e5-8a0d-c1a7705357c2.png)
+
 High precision, vibration and very low noise levels. 
 No angle: 1.8 ° 
 Power: 4.95 V Resistance / phase current 2.75 ohm / phase 
@@ -56,6 +59,8 @@ Output voltages selectable 5V or 3.3V 7A
 When we use the engine with a PWM, we generate a spurious frequency. In addition, the engine running itself generates noise. For these two reasons, it is often useful to add filter capacitors across the motor terminals.
 
 ### LIDAR
+
+![lidar](https://cloud.githubusercontent.com/assets/16665001/12484931/d94839be-c05c-11e5-9947-4096fee30eb9.png)
 
 We agreed on 2 degrees between two measurements. Indeed, it seems to be a good ratio between the scanning time (216S to 120x360) and the gap between the points according to their LIDAR-object distance. If we can get a small gap we will, this would increase the accuracy of measurements, however, we must also respect the time constraints of up to 3 minutes for all the measures.
 
