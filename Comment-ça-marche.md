@@ -28,7 +28,12 @@ Concernant le moteur, nous nous sommes fixés certaines contraintes. La premièr
 La deuxième contrainte concerne le poids supporté par le moteur. Toute la structure reposera dessus, nous avons donc choisi ce matériel en fonction de son couple de maintien : il fallait qu’il soit suffisamment élevé pour supporter tous les autres composants.
 Nous avons donc choisi un moteur qui correspond à ces contraintes :
 Moteur 23HS41-1804S
+
 ### Moteur pas-à-pas bipolaire de taille Nema 23, 
+
+![tourne](https://cloud.githubusercontent.com/assets/16665001/12484930/d947fb2a-c05c-11e5-9846-8edcfac89a85.png)
+![moteur](https://cloud.githubusercontent.com/assets/16665001/12484929/d947d848-c05c-11e5-8a0d-c1a7705357c2.png)
+
 grande précision, niveaux de vibrations et de bruits très faibles.
 Angle par pas: 1,8°
 Alimentation: 4,95 V
@@ -59,6 +64,9 @@ Tensions de sortie sélectionnables : 5 V ou 3,3 V
 Lorsque nous utilisons le moteur avec une PWM, nous générons une fréquence parasite. De plus, le moteur qui tourne génère lui-même des parasites. Pour ces deux raisons, il est souvent utile d’ajouter des condensateurs de filtrage aux bornes du moteur.
 
 ## LIDAR
+
+![lidar](https://cloud.githubusercontent.com/assets/16665001/12484931/d94839be-c05c-11e5-9947-4096fee30eb9.png)
+
 Nous nous sommes mis d’accord sur 2° entre les captures. En effet, cela paraît être un bon ratio entre le temps de balayage (216s pour 120x360) et l'écart entre les points en fonction de leur distance LIDAR-objet. Si nous pouvons obtenir un écart plus faible nous le ferons, cela permettrait d’augmenter la précision des mesures, cependant il nous faut aussi respecter des contraintes de temps de 3 minutes maximum pour la totalité des mesures.
 
 ## Impression 3D
