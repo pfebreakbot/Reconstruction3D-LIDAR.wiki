@@ -21,6 +21,9 @@ Consommation maximale mesurée: 350 mA
 Poids : 45 g
 
 ## Hardware
+
+![image](https://cloud.githubusercontent.com/assets/16665001/12484826/56e8f9c2-c05c-11e5-8748-e391511032f1.GIF)
+
 Concernant le moteur, nous nous sommes fixés certaines contraintes. La première a été expliquée dans la partie traitant des objectifs. Elle concerne l’angle du pas. En effet, nous voulons une précision satisfaisante lors de notre cartographie, nous devons donc avoir un angle de mesure suffisamment petit pour coller à nos objectifs. Cependant, il faut aussi que ces mesures soient faites en moins de 3 minutes, pour ne pas gêner l’utilisateur avec la durée.
 La deuxième contrainte concerne le poids supporté par le moteur. Toute la structure reposera dessus, nous avons donc choisi ce matériel en fonction de son couple de maintien : il fallait qu’il soit suffisamment élevé pour supporter tous les autres composants.
 Nous avons donc choisi un moteur qui correspond à ces contraintes :
